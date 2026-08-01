@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Started — Tabula Rasa Coaching</title>
+<link rel="stylesheet" href="assets/trc.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+</head>
+<body>
+
+<nav class="trc-nav">
+  <a href="index.html" class="trc-nav-logo">Tabula Rasa <span>Coaching</span></a>
+  <ul class="trc-nav-links">
+    <li><a href="students.html">Students</a></li>
+    <li><a href="early-career.html">Early Career</a></li>
+    <li><a href="career-changers.html">Career Changers</a></li>
+    <li><a href="mid-career.html">Mid-Career</a></li>
+    <li><a href="senior-executive.html">Executive</a></li>
+    <li><a href="commitment.html">Our Commitment</a></li>
+    <li><a href="contact.html" class="trc-nav-cta active">Get Started</a></li>
+  </ul>
+</nav>
+
+<div class="trc-page" style="max-width:780px;">
+
+  <!-- HERO -->
+  <div class="trc-hero">
+    <span class="trc-eyebrow">Tabula Rasa Coaching · Let's Talk</span>
+    <h1>Every Great Career Move<br>Starts with a <em>Conversation.</em></h1>
+    <p class="trc-hero-sub">Tell us a little about where you are and what you're looking for. A member of our team will be in touch personally — no automated responses, no pressure, just a real conversation about what's possible for you.</p>
+  </div>
+
+  <!-- CONTACT LAYOUT -->
+  <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-bottom:2rem;">
+
+    <!-- LEFT: FORM -->
+    <div style="grid-column: 1 / -1;">
+      <div class="trc-card" style="padding:2rem;">
+
+        <div class="trc-label" style="margin-bottom:1rem;">Tell us about yourself</div>
+
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" style="display:flex;flex-direction:column;gap:1.25rem;">
+
+          <!-- NAME ROW -->
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+            <div>
+              <label style="display:block;font-size:13px;font-weight:500;color:var(--trc-text);margin-bottom:6px;">First name</label>
+              <input type="text" name="first_name" required placeholder="Karen"
+                style="width:100%;padding:10px 14px;border:0.5px solid var(--trc-border);border-radius:10px;font-size:14px;font-family:'DM Sans',sans-serif;background:var(--trc-surface);color:var(--trc-text);outline:none;">
+            </div>
+            <div>
+              <label style="display:block;font-size:13px;font-weight:500;color:var(--trc-text);margin-bottom:6px;">Last name</label>
+              <input type="text" name="last_name" required placeholder="Florence"
+                style="width:100%;padding:10px 14px;border:0.5px solid var(--trc-border);border-radius:10px;font-size:14px;font-family:'DM Sans',sans-serif;background:var(--trc-surface);color:var(--trc-text);outline:none;">
+            </div>
+          </div>
+
+          <!-- EMAIL + PHONE -->
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem;">
+            <div>
+              <label style="display:block;font-size:13px;font-weight:500;color:var(--trc-text);margin-bottom:6px;">Email address</label>
+              <input type="email" name="email" required placeholder="you@email.com"
+                style="width:100%;padding:10px 14px;border:0.5px solid var(--trc-border);border-radius:10px;font-size:14px;font-family:'DM Sans',sans-serif;background:var(--trc-surface);color:var(--trc-text);outline:none;">
+            </div>
+            <div>
+              <label style="display:block;font-size:13px;font-weight:500;color:var(--trc-text);margin-bottom:6px;">Phone <span style="font-weight:400;color:var(--trc-muted);">(optional)</span></label>
+              <input type="tel" name="phone" placeholder="(610) 555-0100"
+                style="width:100%;padding:10px 14px;border:0.5px solid var(--trc-border);border-radius:10px;font-size:14px;font-family:'DM Sans',sans-serif;background:var(--trc-surface);color:var(--trc-text);outline:none;">
+            </div>
+          </div>
+
+          <!-- WHICH PROGRAM -->
+          <div>
+            <label style="display:block;font-size:13px;font-weight:500;color:var(--trc-text);margin-bottom:6px;">Which program are you interested in?</label>
+            <select name="program" required
+              style="width:100%;padding:10px 14px;border:0.5px solid var(--trc-border);border-radius:10px;font-size:14px;font-family:'DM Sans',sans-serif;background:var(--trc-surface);color:var(--trc-text);outline:none;appearance:none;">
+              <option value="" disabled selected>Select a program...</option>
+              <option value="student">Students & New Graduates — Packages starting at $599</option>
+              <option value="career-changer">Career Changers & Professionals in Transition — Packages starting at $699</option>
+              <option value="mid-career">Ambitious Mid-Career & Ready for More — Packages starting at $699</option>
+              <option value="executive">Senior & Executive Professionals — Packages starting at $1,299</option>
+              <option value="not-sure">Not sure yet — I'd like to talk it through</option>
+            </select>
+          </div>
+
+          <!-- HOW DID YOU HEAR -->
+          <div>
+            <label style="display:block;font-size:13px;font-weight:500;color:var(--trc-text);margin-bottom:6px;">How did you hear about us? <span style="font-weight:400;color:var(--trc-muted);">(optional)</span></label>
+            <select name="referral"
+              style="width:100%;padding:10px 14px;border:0.5px solid var(--trc-border);border-radius:10px;font-size:14px;font-family:'DM Sans',sans-serif;background:var(--trc-surface);color:var(--trc-text);outline:none;appearance:none;">
+              <option value="" disabled selected>Select one...</option>
+              <option value="google">Google search</option>
+              <option value="linkedin">LinkedIn</option>
+              <option value="referral">Friend or colleague referral</option>
+              <option value="social">Social media</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <!-- MESSAGE -->
+          <div>
+            <label style="display:block;font-size:13px;font-weight:500;color:var(--trc-text);margin-bottom:6px;">Tell us a little about where you are and what you're looking for</label>
+            <textarea name="message" rows="5" required placeholder="Share as much or as little as you'd like — what's prompting your search, what you're hoping for, and any questions you have..."
+              style="width:100%;padding:10px 14px;border:0.5px solid var(--trc-border);border-radius:10px;font-size:14px;font-family:'DM Sans',sans-serif;background:var(--trc-surface);color:var(--trc-text);outline:none;resize:vertical;line-height:1.6;"></textarea>
+          </div>
+
+          <!-- SUBMIT -->
+          <div>
+            <button type="submit" class="trc-cta-btn" style="width:100%;font-size:15px;padding:14px;">
+              Send my message →
+            </button>
+            <p style="font-size:12px;color:var(--trc-muted);margin-top:0.75rem;text-align:center;">We respond to every inquiry personally — usually within one business day.</p>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT INFO CARDS -->
+  <div class="trc-grid-3" style="margin-bottom:2rem;">
+    <div class="trc-card surface" style="text-align:center;">
+      <div class="trc-card-icon blue" style="margin:0 auto 0.75rem;"><i class="ti ti-mail"></i></div>
+      <h4>Email us</h4>
+      <p style="margin-top:0.5rem;"><a href="mailto:hello@tabularasacoaching.com" style="color:var(--trc-blue);text-decoration:none;font-size:14px;">hello@tabularasacoaching.com</a></p>
+    </div>
+    <div class="trc-card surface" style="text-align:center;">
+      <div class="trc-card-icon blue" style="margin:0 auto 0.75rem;"><i class="ti ti-calendar"></i></div>
+      <h4>Book directly</h4>
+      <p style="margin-top:0.5rem;"><a href="https://tabularasacoaching.as.me" target="_blank" style="color:var(--trc-blue);text-decoration:none;font-size:14px;">tabularasacoaching.as.me</a></p>
+    </div>
+    <div class="trc-card surface" style="text-align:center;">
+      <div class="trc-card-icon blue" style="margin:0 auto 0.75rem;"><i class="ti ti-map-pin"></i></div>
+      <h4>Based in</h4>
+      <p style="margin-top:0.5rem;font-size:14px;color:var(--trc-muted);">Glenmoore, PA<br>Serving clients nationwide</p>
+    </div>
+  </div>
+
+  <!-- REASSURANCE -->
+  <div class="trc-quote">
+    <p>"There is no wrong reason to reach out. Whether you know exactly what you need or you're simply feeling stuck and not sure where to start — a conversation is always the right first step. I look forward to hearing from you."</p>
+    <cite>— Karen Florence, CPC | Founder, Tabula Rasa Coaching</cite>
+  </div>
+
+</div>
+
+<footer class="trc-footer">
+  <p>© 2025 <span>Tabula Rasa Coaching</span> · Glenmoore, PA · All rights reserved</p>
+</footer>
+
+</body>
+</html>
